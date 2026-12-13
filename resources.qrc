@@ -1,0 +1,9 @@
+<RCC>
+  <qresource prefix="/icons">
+    <file alias="arrow-down.xpm">assets/arrow-down.xpm</file>
+    <file alias="arrow-down-small.xpm">assets/arrow-down-small.xpm</file>
+    <file alias="arrow-up.xpm">assets/arrow-up.xpm</file>
+    <file alias="checkout-mark.png">assets/checkout-mark.png</file>
+    <file alias="kmy-logo.png">assets/kmy-logo.png</file>
+  </qresource>
+</RCC>

@@ -1,0 +1,21 @@
+/* XPM */
+static const char *arrow_down_xpm[] = {
+"16 16 2 1",
+"  c None",
+"G c #176f4b",
+"      GGGG      ",
+"      GGGG      ",
+"      GGGG      ",
+"      GGGG      ",
+"      GGGG      ",
+"      GGGG      ",
+"      GGGG      ",
+"      GGGG      ",
+" GGGGGGGGGGGGGG ",
+"GGGGGGGGGGGGGGGG",
+" GGGGGGGGGGGGGG ",
+"  GGGGGGGGGGGG  ",
+"   GGGGGGGGGG   ",
+"    GGGGGGGG    ",
+"     GGGGGG     ",
+"      GGGG      "};
