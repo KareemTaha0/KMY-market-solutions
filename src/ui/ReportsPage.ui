@@ -1,0 +1,1476 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>ReportsPage</class>
+ <widget class="QWidget" name="ReportsPage">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1180</width>
+    <height>820</height>
+   </rect>
+  </property>
+  <property name="minimumSize">
+   <size>
+    <width>980</width>
+    <height>680</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>KMY | Reports &amp; Extras</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QWidget#ReportsPage { font-family: 'Segoe UI'; font-size: 11px; color: #263b32; background: #f3f8f5; }
+QWidget#headerWidget { background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #176f4b, stop:1 #24945d); }
+QWidget#navigationWidget { background: #e8f3ec; }
+QScrollArea#mainScrollArea, QWidget#qt_scrollarea_viewport, QStackedWidget#pageStack, QWidget#salesPage, QWidget#bestPage, QWidget#lanePage { background: #f3f8f5; }
+QLabel { background: transparent; }
+QFrame#salesFiltersPanel, QFrame#salesTotalCard, QFrame#salesOrdersCard, QFrame#salesBasketCard, QFrame#chartPanel, QFrame#recentSalesPanel, QFrame#bestFiltersPanel, QFrame#bestUnitsCard, QFrame#bestProductCard, QFrame#bestCategoryCard, QFrame#bestResultsPanel, QFrame#simulationControlsPanel, QFrame#openLanesCard, QFrame#queueCustomersCard, QFrame#waitCard, QFrame#panel { background: #f3f8f5; border: 1px solid #d5e4db; border-radius: 7px; }
+QComboBox, QDateEdit, QSpinBox { background: white; border: 1px solid #176f4b; border-radius: 5px; padding: 4px 8px; color: #263b32; min-height: 22px; }
+QComboBox:focus, QDateEdit:focus, QSpinBox:focus { border: 2px solid #176f4b; }
+QComboBox::drop-down, QDateEdit::drop-down, QDateTimeEdit::drop-down { subcontrol-origin: padding; subcontrol-position: top right; width: 28px; border-left: 1px solid #176f4b; border-top-right-radius: 5px; border-bottom-right-radius: 5px; background: #f7faf8; }
+QComboBox::down-arrow, QDateEdit::down-arrow, QDateTimeEdit::down-arrow { image: url(:/icons/arrow-down.xpm); width: 16px; height: 16px; }
+QSpinBox::up-button, QSpinBox::down-button { subcontrol-origin: border; width: 18px; border-left: 1px solid #d5e4db; background: #f7faf8; }
+QSpinBox::up-button { subcontrol-position: top right; border-top-right-radius: 4px; }
+QSpinBox::down-button { subcontrol-position: bottom right; border-bottom-right-radius: 4px; }
+QSpinBox::up-arrow { image: url(:/icons/arrow-up.xpm); width: 8px; height: 8px; }
+QSpinBox::down-arrow { image: url(:/icons/arrow-down-small.xpm); width: 8px; height: 8px; }
+QLabel#salesTitleLabel, QLabel#bestTitleLabel, QLabel#laneTitleLabel { color: #263b32; font-size: 20px; font-weight: 600; }
+QLabel#salesSubtitleLabel, QLabel#bestSubtitleLabel, QLabel#laneSubtitleLabel { color: #6c8176; font-size: 10px; }
+QLabel#salesFromCaption, QLabel#salesToCaption, QLabel#salesGroupingCaption, QLabel#bestFromCaption, QLabel#bestToCaption, QLabel#bestRankingCaption, QLabel#laneCountCaption, QLabel#customerCountCaption, QLabel#serviceTimeCaption { color: #6c8176; font-size: 10px; }
+QLabel#salesTotalTitle, QLabel#salesOrdersTitle, QLabel#salesBasketTitle, QLabel#bestUnitsTitle, QLabel#bestProductTitle, QLabel#bestCategoryTitle, QLabel#openLanesTitle, QLabel#queueCustomersTitle, QLabel#waitTitle { color: #6c8176; font-size: 10px; font-weight: 600; }
+QLabel#salesOrdersValue, QLabel#salesBasketValue, QLabel#bestProductValue, QLabel#bestCategoryValue, QLabel#queueCustomersValue, QLabel#waitValue { color: #263b32; font-size: 21px; font-weight: 600; }
+QLabel#salesTotalValue, QLabel#bestUnitsValue, QLabel#openLanesValue { color: #176f4b; font-size: 21px; font-weight: 600; }
+QLabel#salesTotalCaption, QLabel#salesOrdersCaption, QLabel#salesBasketCaption, QLabel#bestUnitsCaption, QLabel#bestProductCaption, QLabel#bestCategoryCaption, QLabel#openLanesCaption, QLabel#queueCustomersCaption, QLabel#waitCaption { color: #6c8176; font-size: 10px; }
+QLabel#chartTitleLabel, QLabel#recentSalesTitle, QLabel#bestResultsTitle, QLabel#laneStatusTitle { color: #263b32; font-size: 12px; font-weight: 600; }
+QLabel#chartCaptionLabel { color: #6c8176; font-size: 9px; }
+QPushButton { min-height: 34px; border-radius: 5px; padding: 0 12px; }
+QPushButton#salesRefreshButton, QPushButton#bestRefreshButton, QPushButton#startSimulationButton { background: #176f4b; color: white; border: 1px solid #176f4b; padding: 0 14px; font-weight: 600; }
+QPushButton#salesRefreshButton:hover, QPushButton#bestRefreshButton:hover, QPushButton#startSimulationButton:hover { background: #0f5f3e; }
+QPushButton#salesExportButton, QPushButton#bestExportButton, QPushButton#resetSimulationButton { background: #eef5f0; color: #263b32; border: 1px solid #c8d9cf; }
+QPushButton#salesExportButton:hover, QPushButton#bestExportButton:hover, QPushButton#resetSimulationButton:hover { background: #e1eee6; }</string>
+  </property>
+  <layout class="QVBoxLayout" name="outerLayout">
+   <property name="spacing">
+    <number>0</number>
+   </property>
+   <property name="leftMargin">
+    <number>0</number>
+   </property>
+   <property name="topMargin">
+    <number>0</number>
+   </property>
+   <property name="rightMargin">
+    <number>0</number>
+   </property>
+   <property name="bottomMargin">
+    <number>0</number>
+   </property>
+   <item>
+    <widget class="QWidget" name="headerWidget">
+     <property name="minimumSize"><size><width>0</width><height>66</height></size></property>
+     <property name="maximumSize"><size><width>16777215</width><height>66</height></size></property>
+     <layout class="QHBoxLayout" name="headerLayout">
+     <property name="spacing">
+      <number>10</number>
+     </property>
+     <property name="leftMargin">
+      <number>16</number>
+     </property>
+     <property name="topMargin">
+      <number>7</number>
+     </property>
+     <property name="rightMargin">
+      <number>20</number>
+     </property>
+     <property name="bottomMargin">
+      <number>7</number>
+     </property>
+     <item>
+      <widget class="QLabel" name="logoLabel">
+       <property name="minimumSize">
+        <size>
+         <width>40</width>
+         <height>40</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>40</width>
+         <height>40</height>
+        </size>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="pixmap">
+        <pixmap>:/icons/kmy-logo.png</pixmap>
+       </property>
+       <property name="scaledContents">
+        <bool>true</bool>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignmentFlag::AlignCenter</set>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <layout class="QVBoxLayout" name="brandLayout">
+       <property name="spacing">
+        <number>0</number>
+       </property>
+       <item>
+        <widget class="QLabel" name="brandNameLabel">
+         <property name="styleSheet">
+          <string notr="true">background: transparent; color: white; font-size: 19px; font-weight: 600;</string>
+         </property>
+         <property name="text">
+          <string>KMY</string>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <widget class="QLabel" name="brandSubtitleLabel">
+         <property name="styleSheet">
+          <string notr="true">background: transparent; color: #f1f8f3; font-size: 11px; font-weight: 600;</string>
+         </property>
+         <property name="text">
+          <string>Supermarket Checkout</string>
+         </property>
+        </widget>
+       </item>
+      </layout>
+     </item>
+     <item>
+      <spacer name="headerSpacer">
+       <property name="orientation">
+        <enum>Qt::Orientation::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QLabel" name="moduleNameLabel">
+       <property name="styleSheet">
+        <string notr="true">background: transparent; color: white; letter-spacing: 1px; font-size: 11px; font-weight: 600;</string>
+       </property>
+       <property name="text">
+        <string>REPORTS &amp; EXTRAS</string>
+       </property>
+      </widget>
+     </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QWidget" name="navigationWidget">
+     <property name="minimumSize"><size><width>0</width><height>54</height></size></property>
+     <property name="maximumSize"><size><width>16777215</width><height>54</height></size></property>
+     <layout class="QHBoxLayout" name="navigationLayout">
+     <property name="spacing">
+      <number>8</number>
+     </property>
+     <property name="leftMargin">
+      <number>16</number>
+     </property>
+     <property name="topMargin">
+      <number>7</number>
+     </property>
+     <property name="rightMargin">
+      <number>16</number>
+     </property>
+     <property name="bottomMargin">
+      <number>7</number>
+     </property>
+     <item>
+      <widget class="QPushButton" name="salesNavButton">
+       <property name="text">
+        <string>▤   Sales Reports</string>
+       </property>
+       <property name="checkable">
+        <bool>true</bool>
+       </property>
+       <property name="checked">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="bestNavButton">
+       <property name="text">
+        <string>★   Best Sellers</string>
+       </property>
+       <property name="checkable">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="laneNavButton">
+       <property name="text">
+        <string>≋   Lane Queue Simulation</string>
+       </property>
+       <property name="checkable">
+        <bool>true</bool>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="navigationSpacer">
+       <property name="orientation">
+        <enum>Qt::Orientation::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     </layout>
+    </widget>
+   </item>
+   <item>
+    <widget class="QScrollArea" name="mainScrollArea">
+     <property name="frameShape">
+      <enum>QFrame::Shape::NoFrame</enum>
+     </property>
+     <property name="widgetResizable">
+      <bool>true</bool>
+     </property>
+     <widget class="QStackedWidget" name="pageStack">
+      <widget class="QWidget" name="salesPage">
+       <layout class="QVBoxLayout" name="salesPageLayout">
+        <property name="spacing">
+         <number>12</number>
+        </property>
+        <property name="leftMargin">
+         <number>18</number>
+        </property>
+        <property name="topMargin">
+         <number>15</number>
+        </property>
+        <property name="rightMargin">
+         <number>18</number>
+        </property>
+        <property name="bottomMargin">
+         <number>22</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="salesTitleLabel">
+          <property name="text">
+           <string>Sales Reports</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="salesSubtitleLabel">
+          <property name="text">
+           <string>Review sales performance for the selected period.</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QFrame" name="salesFiltersPanel">
+          <property name="frameShape">
+           <enum>QFrame::Shape::StyledPanel</enum>
+          </property>
+          <layout class="QHBoxLayout" name="salesFilterLayout">
+           <property name="spacing">
+            <number>10</number>
+           </property>
+           <property name="leftMargin">
+            <number>13</number>
+           </property>
+           <property name="topMargin">
+            <number>10</number>
+           </property>
+           <property name="rightMargin">
+            <number>13</number>
+           </property>
+           <property name="bottomMargin">
+            <number>10</number>
+           </property>
+           <item>
+            <layout class="QVBoxLayout" name="salesFromLayout">
+             <property name="spacing">
+              <number>4</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="salesFromCaption">
+               <property name="text">
+                <string>From</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QDateEdit" name="salesFromDate">
+               <property name="minimumSize">
+                <size>
+                <width>250</width>
+                 <height>32</height>
+                </size>
+               </property>
+               <property name="displayFormat">
+                <string>dd MMM yyyy</string>
+               </property>
+               <property name="calendarPopup">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <layout class="QVBoxLayout" name="salesToLayout">
+             <property name="spacing">
+              <number>4</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="salesToCaption">
+               <property name="text">
+                <string>To</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QDateEdit" name="salesToDate">
+               <property name="minimumSize">
+                <size>
+                <width>250</width>
+                 <height>32</height>
+                </size>
+               </property>
+               <property name="displayFormat">
+                <string>dd MMM yyyy</string>
+               </property>
+               <property name="calendarPopup">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <layout class="QVBoxLayout" name="salesGroupingLayout">
+             <property name="spacing">
+              <number>4</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="salesGroupingCaption">
+               <property name="text">
+                <string>Group by</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QComboBox" name="salesGroupingCombo">
+               <property name="minimumSize">
+                <size>
+                <width>220</width>
+                 <height>32</height>
+                </size>
+               </property>
+               <item>
+                <property name="text">
+                 <string>Day</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Week</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Month</string>
+                </property>
+               </item>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <spacer name="salesFilterSpacer">
+             <property name="orientation">
+              <enum>Qt::Orientation::Horizontal</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>30</width>
+               <height>20</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+           <item>
+            <widget class="QPushButton" name="salesRefreshButton">
+             <property name="text">
+              <string>↻  Refresh</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="salesExportButton">
+             <property name="text">
+              <string>Export</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="salesKpiLayout">
+          <property name="spacing">
+           <number>12</number>
+          </property>
+          <item>
+           <widget class="QFrame" name="salesTotalCard">
+            <property name="frameShape">
+             <enum>QFrame::Shape::StyledPanel</enum>
+            </property>
+            <layout class="QVBoxLayout" name="salesTotalCardLayout">
+             <property name="spacing">
+              <number>4</number>
+             </property>
+             <property name="leftMargin">
+              <number>15</number>
+             </property>
+             <property name="topMargin">
+              <number>12</number>
+             </property>
+             <property name="rightMargin">
+              <number>15</number>
+             </property>
+             <property name="bottomMargin">
+              <number>12</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="salesTotalTitle">
+               <property name="text">
+                <string>TOTAL SALES</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="salesTotalValue">
+               <property name="text">
+                <string>EGP 0.00</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="salesTotalCaption">
+               <property name="text">
+                <string>For selected period</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="salesOrdersCard">
+            <property name="frameShape">
+             <enum>QFrame::Shape::StyledPanel</enum>
+            </property>
+            <layout class="QVBoxLayout" name="salesOrdersCardLayout">
+             <property name="spacing">
+              <number>4</number>
+             </property>
+             <property name="leftMargin">
+              <number>15</number>
+             </property>
+             <property name="topMargin">
+              <number>12</number>
+             </property>
+             <property name="rightMargin">
+              <number>15</number>
+             </property>
+             <property name="bottomMargin">
+              <number>12</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="salesOrdersTitle">
+               <property name="text">
+                <string>COMPLETED ORDERS</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="salesOrdersValue">
+               <property name="text">
+                <string>0</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="salesOrdersCaption">
+               <property name="text">
+                <string>Across all checkout lanes</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="salesBasketCard">
+            <property name="frameShape">
+             <enum>QFrame::Shape::StyledPanel</enum>
+            </property>
+            <layout class="QVBoxLayout" name="salesBasketCardLayout">
+             <property name="spacing">
+              <number>4</number>
+             </property>
+             <property name="leftMargin">
+              <number>15</number>
+             </property>
+             <property name="topMargin">
+              <number>12</number>
+             </property>
+             <property name="rightMargin">
+              <number>15</number>
+             </property>
+             <property name="bottomMargin">
+              <number>12</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="salesBasketTitle">
+               <property name="text">
+                <string>AVERAGE BASKET</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="salesBasketValue">
+               <property name="text">
+                <string>EGP 0.00</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="salesBasketCaption">
+               <property name="text">
+                <string>Sales divided by orders</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QFrame" name="chartPanel">
+          <property name="frameShape">
+           <enum>QFrame::Shape::StyledPanel</enum>
+          </property>
+          <layout class="QVBoxLayout" name="chartPanelLayout">
+           <property name="spacing">
+            <number>5</number>
+           </property>
+           <property name="leftMargin">
+            <number>14</number>
+           </property>
+           <property name="topMargin">
+            <number>12</number>
+           </property>
+           <property name="rightMargin">
+            <number>14</number>
+           </property>
+           <property name="bottomMargin">
+            <number>10</number>
+           </property>
+           <item>
+            <layout class="QHBoxLayout" name="chartHeaderLayout">
+             <item>
+              <widget class="QLabel" name="chartTitleLabel">
+               <property name="text">
+                <string>Sales Trend</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="chartHeaderSpacer">
+               <property name="orientation">
+                <enum>Qt::Orientation::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+             <item>
+              <widget class="QLabel" name="chartCaptionLabel">
+               <property name="text">
+                <string>Sales by day · EGP</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QWidget" name="chartContainer" native="true">
+             <property name="minimumSize">
+              <size>
+                <width>0</width>
+               <height>220</height>
+              </size>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <widget class="QFrame" name="recentSalesPanel">
+          <property name="frameShape">
+           <enum>QFrame::Shape::StyledPanel</enum>
+          </property>
+          <layout class="QVBoxLayout" name="recentSalesLayout">
+           <property name="spacing">
+            <number>8</number>
+           </property>
+           <property name="leftMargin">
+            <number>13</number>
+           </property>
+           <property name="topMargin">
+            <number>11</number>
+           </property>
+           <property name="rightMargin">
+            <number>13</number>
+           </property>
+           <property name="bottomMargin">
+            <number>12</number>
+           </property>
+           <item>
+            <widget class="QLabel" name="recentSalesTitle">
+             <property name="text">
+              <string>Recent Sales</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QTableWidget" name="salesTable">
+             <property name="minimumSize">
+              <size>
+                <width>0</width>
+               <height>225</height>
+              </size>
+             </property>
+             <column>
+              <property name="text">
+               <string>Receipt</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Date &amp; Time</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Cashier</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Items</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Total (EGP)</string>
+              </property>
+             </column>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="bestPage">
+       <layout class="QVBoxLayout" name="bestPageLayout">
+        <property name="spacing">
+         <number>12</number>
+        </property>
+        <property name="leftMargin">
+         <number>18</number>
+        </property>
+        <property name="topMargin">
+         <number>15</number>
+        </property>
+        <property name="rightMargin">
+         <number>18</number>
+        </property>
+        <property name="bottomMargin">
+         <number>22</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="bestTitleLabel">
+          <property name="text">
+           <string>Best Sellers</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="bestSubtitleLabel">
+          <property name="text">
+           <string>See which products contribute most to store sales.</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QFrame" name="bestFiltersPanel">
+          <property name="frameShape">
+           <enum>QFrame::Shape::StyledPanel</enum>
+          </property>
+          <layout class="QHBoxLayout" name="bestFilterLayout">
+           <property name="spacing">
+            <number>10</number>
+           </property>
+           <property name="leftMargin">
+            <number>13</number>
+           </property>
+           <property name="topMargin">
+            <number>10</number>
+           </property>
+           <property name="rightMargin">
+            <number>13</number>
+           </property>
+           <property name="bottomMargin">
+            <number>10</number>
+           </property>
+           <item>
+            <layout class="QVBoxLayout" name="bestFromLayout">
+             <property name="spacing">
+              <number>4</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="bestFromCaption">
+               <property name="text">
+                <string>From</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QDateEdit" name="bestFromDate">
+               <property name="minimumSize">
+                <size>
+                 <width>250</width>
+                 <height>32</height>
+                </size>
+               </property>
+               <property name="displayFormat">
+                <string>dd MMM yyyy</string>
+               </property>
+               <property name="calendarPopup">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <layout class="QVBoxLayout" name="bestToLayout">
+             <property name="spacing">
+              <number>4</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="bestToCaption">
+               <property name="text">
+                <string>To</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QDateEdit" name="bestToDate">
+               <property name="minimumSize">
+                <size>
+                 <width>250</width>
+                 <height>32</height>
+                </size>
+               </property>
+               <property name="displayFormat">
+                <string>dd MMM yyyy</string>
+               </property>
+               <property name="calendarPopup">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <layout class="QVBoxLayout" name="bestRankingLayout">
+             <property name="spacing">
+              <number>4</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="bestRankingCaption">
+               <property name="text">
+                <string>Rank by</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QComboBox" name="bestRankingCombo">
+               <property name="minimumSize">
+                <size>
+                 <width>220</width>
+                 <height>32</height>
+                </size>
+               </property>
+               <item>
+                <property name="text">
+                 <string>Units sold</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Revenue</string>
+                </property>
+               </item>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <spacer name="bestFilterSpacer">
+             <property name="orientation">
+              <enum>Qt::Orientation::Horizontal</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>30</width>
+               <height>20</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+           <item>
+            <widget class="QPushButton" name="bestRefreshButton">
+             <property name="text">
+              <string>↻  Refresh</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="bestExportButton">
+             <property name="text">
+              <string>Export</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="bestKpiLayout">
+          <property name="spacing">
+           <number>12</number>
+          </property>
+          <item>
+           <widget class="QFrame" name="bestUnitsCard">
+            <property name="frameShape">
+             <enum>QFrame::Shape::StyledPanel</enum>
+            </property>
+            <layout class="QVBoxLayout" name="bestUnitsCardLayout">
+             <property name="spacing">
+              <number>4</number>
+             </property>
+             <property name="leftMargin">
+              <number>15</number>
+             </property>
+             <property name="topMargin">
+              <number>12</number>
+             </property>
+             <property name="rightMargin">
+              <number>15</number>
+             </property>
+             <property name="bottomMargin">
+              <number>12</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="bestUnitsTitle">
+               <property name="text">
+                <string>UNITS SOLD</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="bestUnitsValue">
+               <property name="text">
+                <string>0</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="bestUnitsCaption">
+               <property name="text">
+                <string>For selected period</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="bestProductCard">
+            <property name="frameShape">
+             <enum>QFrame::Shape::StyledPanel</enum>
+            </property>
+            <layout class="QVBoxLayout" name="bestProductCardLayout">
+             <property name="spacing">
+              <number>4</number>
+             </property>
+             <property name="leftMargin">
+              <number>15</number>
+             </property>
+             <property name="topMargin">
+              <number>12</number>
+             </property>
+             <property name="rightMargin">
+              <number>15</number>
+             </property>
+             <property name="bottomMargin">
+              <number>12</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="bestProductTitle">
+               <property name="text">
+                <string>TOP PRODUCT</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="bestProductValue">
+               <property name="text">
+                <string>—</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="bestProductCaption">
+               <property name="text">
+                <string>Based on selected ranking</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="bestCategoryCard">
+            <property name="frameShape">
+             <enum>QFrame::Shape::StyledPanel</enum>
+            </property>
+            <layout class="QVBoxLayout" name="bestCategoryCardLayout">
+             <property name="spacing">
+              <number>4</number>
+             </property>
+             <property name="leftMargin">
+              <number>15</number>
+             </property>
+             <property name="topMargin">
+              <number>12</number>
+             </property>
+             <property name="rightMargin">
+              <number>15</number>
+             </property>
+             <property name="bottomMargin">
+              <number>12</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="bestCategoryTitle">
+               <property name="text">
+                <string>TOP CATEGORY</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="bestCategoryValue">
+               <property name="text">
+                <string>—</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="bestCategoryCaption">
+               <property name="text">
+                <string>Revenue for selected period</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QFrame" name="bestResultsPanel">
+          <property name="frameShape">
+           <enum>QFrame::Shape::StyledPanel</enum>
+          </property>
+          <layout class="QVBoxLayout" name="bestResultsLayout">
+           <property name="spacing">
+            <number>8</number>
+           </property>
+           <property name="leftMargin">
+            <number>13</number>
+           </property>
+           <property name="topMargin">
+            <number>11</number>
+           </property>
+           <property name="rightMargin">
+            <number>13</number>
+           </property>
+           <property name="bottomMargin">
+            <number>12</number>
+           </property>
+           <item>
+            <widget class="QLabel" name="bestResultsTitle">
+             <property name="text">
+              <string>Product Performance</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QTableWidget" name="bestTable">
+             <property name="minimumSize">
+              <size>
+               <width>0</width>
+               <height>310</height>
+              </size>
+             </property>
+             <column>
+              <property name="text">
+               <string>#</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Product</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Category</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Units Sold</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>Revenue (EGP)</string>
+              </property>
+             </column>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="lanePage">
+       <layout class="QVBoxLayout" name="lanePageLayout">
+        <property name="spacing">
+         <number>12</number>
+        </property>
+        <property name="leftMargin">
+         <number>18</number>
+        </property>
+        <property name="topMargin">
+         <number>15</number>
+        </property>
+        <property name="rightMargin">
+         <number>18</number>
+        </property>
+        <property name="bottomMargin">
+         <number>22</number>
+        </property>
+        <item>
+         <widget class="QLabel" name="laneTitleLabel">
+          <property name="text">
+           <string>Lane Queue Simulation</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QLabel" name="laneSubtitleLabel">
+          <property name="text">
+           <string>Estimate lane workload and customer wait times.</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QFrame" name="simulationControlsPanel">
+          <property name="frameShape">
+           <enum>QFrame::Shape::StyledPanel</enum>
+          </property>
+          <layout class="QHBoxLayout" name="simulationControlsLayout">
+           <property name="spacing">
+            <number>12</number>
+           </property>
+           <property name="leftMargin">
+            <number>13</number>
+           </property>
+           <property name="topMargin">
+            <number>10</number>
+           </property>
+           <property name="rightMargin">
+            <number>13</number>
+           </property>
+           <property name="bottomMargin">
+            <number>10</number>
+           </property>
+           <item>
+            <layout class="QVBoxLayout" name="laneCountLayout">
+             <property name="spacing">
+              <number>4</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="laneCountCaption">
+               <property name="text">
+                <string>Checkout lanes</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QSpinBox" name="laneCountInput">
+               <property name="minimumSize">
+                <size>
+                 <width>145</width>
+                 <height>32</height>
+                </size>
+               </property>
+               <property name="minimum">
+                <number>1</number>
+               </property>
+               <property name="maximum">
+                <number>12</number>
+               </property>
+               <property name="value">
+                <number>4</number>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <layout class="QVBoxLayout" name="customerCountLayout">
+             <property name="spacing">
+              <number>4</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="customerCountCaption">
+               <property name="text">
+                <string>Customers</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QSpinBox" name="customerCountInput">
+               <property name="minimumSize">
+                <size>
+                 <width>145</width>
+                 <height>32</height>
+                </size>
+               </property>
+               <property name="minimum">
+                <number>1</number>
+               </property>
+               <property name="maximum">
+                <number>200</number>
+               </property>
+               <property name="value">
+                <number>24</number>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <layout class="QVBoxLayout" name="serviceTimeLayout">
+             <property name="spacing">
+              <number>4</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="serviceTimeCaption">
+               <property name="text">
+                <string>Avg. service time (min)</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QSpinBox" name="serviceTimeInput">
+               <property name="minimumSize">
+                <size>
+                 <width>145</width>
+                 <height>32</height>
+                </size>
+               </property>
+               <property name="minimum">
+                <number>1</number>
+               </property>
+               <property name="maximum">
+                <number>20</number>
+               </property>
+               <property name="value">
+                <number>3</number>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <spacer name="simulationControlsSpacer">
+             <property name="orientation">
+              <enum>Qt::Orientation::Horizontal</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>30</width>
+               <height>20</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+           <item>
+            <widget class="QPushButton" name="startSimulationButton">
+             <property name="text">
+              <string>▶  Start Simulation</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="resetSimulationButton">
+             <property name="text">
+              <string>Reset</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="laneKpiLayout">
+          <property name="spacing">
+           <number>12</number>
+          </property>
+          <item>
+           <widget class="QFrame" name="openLanesCard">
+            <property name="frameShape">
+             <enum>QFrame::Shape::StyledPanel</enum>
+            </property>
+            <layout class="QVBoxLayout" name="openLanesCardLayout">
+             <property name="spacing">
+              <number>4</number>
+             </property>
+             <property name="leftMargin">
+              <number>15</number>
+             </property>
+             <property name="topMargin">
+              <number>12</number>
+             </property>
+             <property name="rightMargin">
+              <number>15</number>
+             </property>
+             <property name="bottomMargin">
+              <number>12</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="openLanesTitle">
+               <property name="text">
+                <string>OPEN LANES</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="openLanesValue">
+               <property name="text">
+                <string>4</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="openLanesCaption">
+               <property name="text">
+                <string>Ready for simulation</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="queueCustomersCard">
+            <property name="frameShape">
+             <enum>QFrame::Shape::StyledPanel</enum>
+            </property>
+            <layout class="QVBoxLayout" name="queueCustomersCardLayout">
+             <property name="spacing">
+              <number>4</number>
+             </property>
+             <property name="leftMargin">
+              <number>15</number>
+             </property>
+             <property name="topMargin">
+              <number>12</number>
+             </property>
+             <property name="rightMargin">
+              <number>15</number>
+             </property>
+             <property name="bottomMargin">
+              <number>12</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="queueCustomersTitle">
+               <property name="text">
+                <string>CUSTOMERS SIMULATED</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="queueCustomersValue">
+               <property name="text">
+                <string>0</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="queueCustomersCaption">
+               <property name="text">
+                <string>Total customers in simulation</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+          <item>
+           <widget class="QFrame" name="waitCard">
+            <property name="frameShape">
+             <enum>QFrame::Shape::StyledPanel</enum>
+            </property>
+            <layout class="QVBoxLayout" name="waitCardLayout">
+             <property name="spacing">
+              <number>4</number>
+             </property>
+             <property name="leftMargin">
+              <number>15</number>
+             </property>
+             <property name="topMargin">
+              <number>12</number>
+             </property>
+             <property name="rightMargin">
+              <number>15</number>
+             </property>
+             <property name="bottomMargin">
+              <number>12</number>
+             </property>
+             <item>
+              <widget class="QLabel" name="waitTitle">
+               <property name="text">
+                <string>ESTIMATED AVG. WAIT</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="waitValue">
+               <property name="text">
+                <string>—</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="waitCaption">
+               <property name="text">
+                <string>Minutes per customer</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QLabel" name="laneStatusTitle">
+          <property name="text">
+           <string>Lane Status</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QGridLayout" name="laneGrid">
+          <property name="leftMargin">
+           <number>0</number>
+          </property>
+          <property name="topMargin">
+           <number>0</number>
+          </property>
+          <property name="rightMargin">
+           <number>0</number>
+          </property>
+          <property name="bottomMargin">
+           <number>0</number>
+          </property>
+          <property name="spacing">
+           <number>12</number>
+          </property>
+         </layout>
+        </item>
+        <item>
+         <widget class="QLabel" name="simulationNoteLabel">
+          <property name="styleSheet">
+           <string notr="true">color: #6c8176; font-size: 10px;</string>
+          </property>
+          <property name="text">
+           <string>Local simulation preview · no live checkout data connected.</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignmentFlag::AlignCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <spacer name="laneBottomSpacer">
+          <property name="orientation">
+           <enum>Qt::Orientation::Vertical</enum>
+          </property>
+          <property name="sizeHint" stdset="0">
+           <size>
+            <width>20</width>
+            <height>20</height>
+           </size>
+          </property>
+         </spacer>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources>
+  <include location="resources.qrc"/>
+ </resources>
+ <connections/>
+</ui>

@@ -1,0 +1,10 @@
+/* XPM */
+static const char *arrow_up_xpm[] = {
+"8 5 2 1",
+"  c None",
+"G c #176f4b",
+"   GG   ",
+"  GGGG  ",
+" GGGGGG ",
+"        ",
+"        "};

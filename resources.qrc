@@ -1,0 +1,14 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="icon.png">icon.png</file>
+        <file alias="logo.png">assets/logo.png</file>
+        <file alias="plus.png">assets/plus.png</file>
+        <file alias="minus.png">assets/minus.png</file>
+    </qresource>
+    <qresource prefix="/icons">
+        <file alias="arrow-down.xpm">assets/arrow-down.xpm</file>
+        <file alias="arrow-down-small.xpm">assets/arrow-down-small.xpm</file>
+        <file alias="arrow-up.xpm">assets/arrow-up.xpm</file>
+        <file alias="kmy-logo.png">assets/kmy-logo.png</file>
+    </qresource>
+</RCC>
