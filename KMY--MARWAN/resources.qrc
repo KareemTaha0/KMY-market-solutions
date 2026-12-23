@@ -1,7 +1,0 @@
-<RCC>
-  <qresource prefix="/">
-    <file>logo.png</file>
-    <file>plus.png</file>
-    <file>minus.png</file>
-  </qresource>
-</RCC>
